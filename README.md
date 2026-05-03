@@ -10,6 +10,8 @@ The included example workflow scrapes Product Manager jobs from Euremotejobs, fi
 
 ![Workflow and tools](docs/screenshots/workflow-tools.png)
 
+![Excel sheet output](docs/screenshots/excel-sheet-output.png)
+
 ![Output preview](docs/screenshots/output-preview.png)
 
 ## What This Project Does
